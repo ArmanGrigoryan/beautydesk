@@ -1,0 +1,214 @@
+{
+  "meta": {
+    "homeTitle": "BeautyDesk Demo Salon – book your treatment online",
+    "homeDesc": "Demo beauty salon website: hair, nails, skin and brow treatments. Choose a treatment and a qualified stylist, then book a free time online.",
+    "bookTitle": "Book an appointment",
+    "bookDesc": "Pick a treatment, a qualified stylist and a time. Instant confirmation, free cancellation up to 24 hours before.",
+    "treatmentsTitle": "Treatments and prices",
+    "treatmentsDesc": "Our treatment menu with durations and prices.",
+    "teamTitle": "Our stylists",
+    "teamDesc": "Meet the stylists and their specialities."
+  },
+  "nav": {
+    "home": "Home",
+    "treatments": "Treatments",
+    "team": "Stylists",
+    "book": "Book now",
+    "manage": "My booking",
+    "admin": "Staff login",
+    "language": "Language"
+  },
+  "demoBanner": "Demo website – fictional business, demo data only. Not a real shop; bookings are not real.",
+  "home": {
+    "eyebrow": "Demo beauty salon",
+    "title": "Calm, careful, beautiful.",
+    "lead": "Hair, nails, skin and brows with a modern booking flow. We only offer you stylists who are qualified for the treatment you choose.",
+    "cta": "Book a treatment",
+    "seeTreatments": "See treatments",
+    "hoursTitle": "Opening hours",
+    "hours": "Tuesday – Saturday: 09:00 – 18:00 (Monday: Sofie only, 10:00 – 18:00)",
+    "closed": "Sunday: closed",
+    "locationTitle": "Find us",
+    "location": "Address and phone are placeholders in this demo.",
+    "why1": "Only qualified stylists",
+    "why1d": "Each treatment is only offered with stylists who have the right skill.",
+    "why2": "Your stylist, your time",
+    "why2d": "Choose a favourite stylist or let us pick whoever is free and qualified.",
+    "why3": "Clear cancellation policy",
+    "why3d": "Cancel free of charge with your private link. Rescheduling: cancel and book a new time."
+  },
+  "treatments": {
+    "title": "Treatments and prices",
+    "minutes": "min",
+    "from": "Price",
+    "book": "Book this"
+  },
+  "team": {
+    "title": "Our stylists",
+    "book": "Book with {name}"
+  },
+  "book": {
+    "title": "Book an appointment",
+    "step1": "Treatment",
+    "step2": "Stylist",
+    "step3": "Date & time",
+    "step4": "Your details",
+    "anyStylist": "Any available stylist",
+    "pickDate": "Choose a date",
+    "pickTime": "Choose a time",
+    "noSlots": "No free times on this day. Try another date or stylist.",
+    "loading": "Loading times…",
+    "name": "Full name",
+    "email": "Email",
+    "phone": "Phone (optional)",
+    "submit": "Confirm booking",
+    "submitting": "Booking…",
+    "privacy": "We only use your details to manage this demo booking. Demo data is reset regularly.",
+    "errors": {
+      "name": "Please enter your name (at least 2 characters).",
+      "email": "Please enter a valid email address.",
+      "slot": "Sorry, that time was just taken. Please choose another.",
+      "past": "That time is in the past.",
+      "generic": "Something went wrong. Please try again.",
+      "choose": "Please choose a treatment, stylist and time first."
+    },
+    "with": "with",
+    "on": "on",
+    "at": "at",
+    "total": "Total"
+  },
+  "confirm": {
+    "title": "Booking confirmed",
+    "thanks": "Thank you, {name}! Your appointment is booked.",
+    "keep": "Keep this private link to view or cancel your booking:",
+    "ref": "Reference",
+    "cancelled": "This booking has been cancelled and the time is free again.",
+    "cancelBtn": "Cancel booking",
+    "cancelling": "Cancelling…",
+    "sure": "Cancel this appointment?",
+    "yes": "Yes, cancel",
+    "no": "Keep it",
+    "notFound": "Booking not found.",
+    "status": {
+      "CONFIRMED": "Confirmed",
+      "COMPLETED": "Completed",
+      "CANCELLED": "Cancelled",
+      "NO_SHOW": "No show"
+    },
+    "emailNote": "Demo: no email is sent. Save this page's link."
+  },
+  "manage": {
+    "title": "Find my booking",
+    "lead": "Paste your private booking link or code.",
+    "code": "Booking code",
+    "go": "Open booking"
+  },
+  "footer": {
+    "demo": "BeautyDesk is a portfolio demo. All businesses, people and prices are fictional.",
+    "privacy": "Privacy notice (placeholder)"
+  },
+  "login": {
+    "title": "Staff login",
+    "email": "Email",
+    "password": "Password",
+    "submit": "Sign in",
+    "demoHint": "Demo accounts: owner@beautydesk.demo or sofie@beautydesk.demo, password demo1234",
+    "invalid": "Wrong email or password."
+  },
+  "admin": {
+    "nav": {
+      "dashboard": "Dashboard",
+      "calendar": "Calendar",
+      "bookings": "Bookings",
+      "treatments": "Treatments",
+      "stylists": "Stylists",
+      "customers": "Customers",
+      "activity": "Activity",
+      "signOut": "Sign out"
+    },
+    "dashboard": {
+      "title": "Dashboard",
+      "today": "Today's appointments",
+      "upcoming": "Upcoming (7 days)",
+      "revenue": "Revenue (demo data)",
+      "cancellations": "Cancellation rate",
+      "popular": "Treatment popularity",
+      "none": "Nothing yet."
+    },
+    "calendar": {
+      "title": "Calendar",
+      "day": "Day",
+      "week": "Week",
+      "prev": "Previous",
+      "next": "Next",
+      "today": "Today",
+      "empty": "No appointments."
+    },
+    "bookings": {
+      "title": "Bookings",
+      "search": "Search name or email",
+      "all": "All statuses",
+      "customer": "Customer",
+      "treatment": "Treatment",
+      "stylist": "Stylist",
+      "when": "When",
+      "status": "Status",
+      "actions": "Actions",
+      "complete": "Complete",
+      "cancel": "Cancel",
+      "noShow": "No show",
+      "empty": "No bookings match."
+    },
+    "treatments": {
+      "title": "Treatments",
+      "name": "Name",
+      "duration": "Duration (min)",
+      "price": "Price (EUR)",
+      "active": "Active",
+      "save": "Save",
+      "saved": "Saved"
+    },
+    "stylists": {
+      "title": "Stylists",
+      "hours": "Working hours",
+      "day": "Day",
+      "start": "Start",
+      "end": "End",
+      "break": "Break",
+      "off": "Day off",
+      "timeOff": "Time off",
+      "add": "Add time off",
+      "from": "From",
+      "to": "To",
+      "reason": "Reason",
+      "save": "Save",
+      "saved": "Saved"
+    },
+    "customers": {
+      "title": "Customers",
+      "visits": "Visits",
+      "empty": "No customers yet."
+    },
+    "activity": {
+      "title": "Activity history",
+      "empty": "No activity yet."
+    },
+    "forbidden": "You do not have access to this page."
+  },
+  "days": [
+    "Sunday",
+    "Monday",
+    "Tuesday",
+    "Wednesday",
+    "Thursday",
+    "Friday",
+    "Saturday"
+  ],
+  "errors": {
+    "notFound": "Page not found",
+    "notFoundText": "That page does not exist.",
+    "home": "Back to home",
+    "error": "Something went wrong",
+    "retry": "Try again"
+  }
+}

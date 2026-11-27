@@ -1,0 +1,214 @@
+{
+  "meta": {
+    "homeTitle": "BeautyDesk, salon de beauté fictif – réservez votre soin en ligne",
+    "homeDesc": "Site de démonstration d'un salon de beauté : coiffure, ongles, soins du visage et sourcils. Choisissez un soin et une styliste qualifiée, puis réservez un créneau en ligne.",
+    "bookTitle": "Prendre rendez-vous",
+    "bookDesc": "Choisissez un soin, une styliste qualifiée et un horaire. Confirmation immédiate, annulation gratuite jusqu'à 24 heures avant.",
+    "treatmentsTitle": "Prestations et tarifs",
+    "treatmentsDesc": "Notre carte de prestations avec durées et tarifs.",
+    "teamTitle": "Nos stylistes",
+    "teamDesc": "Découvrez les stylistes et leurs spécialités."
+  },
+  "nav": {
+    "home": "Accueil",
+    "treatments": "Prestations",
+    "team": "Stylistes",
+    "book": "Réserver",
+    "manage": "Mon rendez-vous",
+    "admin": "Espace équipe",
+    "language": "Langue"
+  },
+  "demoBanner": "Site de démonstration – entreprise fictive, données de démo uniquement. Ce n'est pas un vrai salon ; les rendez-vous ne sont pas réels.",
+  "home": {
+    "eyebrow": "Salon de beauté fictif",
+    "title": "Calme, soigné, beau.",
+    "lead": "Cheveux, ongles, peau et sourcils avec une réservation moderne. Nous ne proposons que des stylistes qualifiées pour le soin choisi.",
+    "cta": "Réserver un soin",
+    "seeTreatments": "Voir les prestations",
+    "hoursTitle": "Horaires",
+    "hours": "Du mardi au samedi : 09h00 – 18h00 (lundi : Sofie uniquement, 10h00 – 18h00)",
+    "closed": "Dimanche : fermé",
+    "locationTitle": "Nous trouver",
+    "location": "L'adresse et le téléphone sont des espaces réservés dans cette démo.",
+    "why1": "Uniquement des stylistes qualifiées",
+    "why1d": "Chaque soin n'est proposé qu'avec des stylistes ayant la compétence requise.",
+    "why2": "Votre styliste, votre horaire",
+    "why2d": "Choisissez votre styliste préférée ou laissez-nous attribuer celle qui est libre et qualifiée.",
+    "why3": "Politique d'annulation claire",
+    "why3d": "Annulez gratuitement avec votre lien privé. Pour déplacer : annulez et réservez un nouvel horaire."
+  },
+  "treatments": {
+    "title": "Prestations et tarifs",
+    "minutes": "min",
+    "from": "Prix",
+    "book": "Réserver"
+  },
+  "team": {
+    "title": "Nos stylistes",
+    "book": "Réserver avec {name}"
+  },
+  "book": {
+    "title": "Prendre rendez-vous",
+    "step1": "Prestation",
+    "step2": "Styliste",
+    "step3": "Date et heure",
+    "step4": "Vos coordonnées",
+    "anyStylist": "Premier styliste disponible",
+    "pickDate": "Choisissez une date",
+    "pickTime": "Choisissez une heure",
+    "noSlots": "Aucun créneau libre ce jour-là. Essayez une autre date ou un autre styliste.",
+    "loading": "Chargement des créneaux…",
+    "name": "Nom complet",
+    "email": "E-mail",
+    "phone": "Téléphone (facultatif)",
+    "submit": "Confirmer la réservation",
+    "submitting": "Réservation…",
+    "privacy": "Vos données servent uniquement à gérer ce rendez-vous de démonstration. Les données de démo sont réinitialisées régulièrement.",
+    "errors": {
+      "name": "Saisissez votre nom (au moins 2 caractères).",
+      "email": "Saisissez une adresse e-mail valide.",
+      "slot": "Désolé, ce créneau vient d'être pris. Choisissez-en un autre.",
+      "past": "Ce créneau est dans le passé.",
+      "generic": "Une erreur s'est produite. Veuillez réessayer.",
+      "choose": "Choisissez d'abord une prestation, un styliste et un horaire."
+    },
+    "with": "avec",
+    "on": "le",
+    "at": "à",
+    "total": "Total"
+  },
+  "confirm": {
+    "title": "Rendez-vous confirmé",
+    "thanks": "Merci, {name} ! Votre rendez-vous est réservé.",
+    "keep": "Conservez ce lien privé pour consulter ou annuler votre rendez-vous :",
+    "ref": "Référence",
+    "cancelled": "Ce rendez-vous est annulé et le créneau est de nouveau libre.",
+    "cancelBtn": "Annuler le rendez-vous",
+    "cancelling": "Annulation…",
+    "sure": "Annuler ce rendez-vous ?",
+    "yes": "Oui, annuler",
+    "no": "Le garder",
+    "notFound": "Rendez-vous introuvable.",
+    "status": {
+      "CONFIRMED": "Confirmé",
+      "COMPLETED": "Terminé",
+      "CANCELLED": "Annulé",
+      "NO_SHOW": "Absent"
+    },
+    "emailNote": "Démo : aucun e-mail n'est envoyé. Conservez le lien de cette page."
+  },
+  "manage": {
+    "title": "Retrouver mon rendez-vous",
+    "lead": "Collez votre lien privé ou votre code.",
+    "code": "Code de réservation",
+    "go": "Ouvrir le rendez-vous"
+  },
+  "footer": {
+    "demo": "BeautyDesk est une démo de portfolio. Toutes les entreprises, personnes et tarifs sont fictifs.",
+    "privacy": "Notice de confidentialité (espace réservé)"
+  },
+  "login": {
+    "title": "Connexion équipe",
+    "email": "E-mail",
+    "password": "Mot de passe",
+    "submit": "Se connecter",
+    "demoHint": "Comptes de démo : owner@beautydesk.demo ou sofie@beautydesk.demo, mot de passe demo1234",
+    "invalid": "E-mail ou mot de passe incorrect."
+  },
+  "admin": {
+    "nav": {
+      "dashboard": "Tableau de bord",
+      "calendar": "Calendrier",
+      "bookings": "Rendez-vous",
+      "treatments": "Prestations",
+      "stylists": "Stylistes",
+      "customers": "Clients",
+      "activity": "Activité",
+      "signOut": "Se déconnecter"
+    },
+    "dashboard": {
+      "title": "Tableau de bord",
+      "today": "Rendez-vous du jour",
+      "upcoming": "À venir (7 jours)",
+      "revenue": "Chiffre d'affaires (données de démo)",
+      "cancellations": "Taux d'annulation",
+      "popular": "Prestations populaires",
+      "none": "Rien pour l'instant."
+    },
+    "calendar": {
+      "title": "Calendrier",
+      "day": "Jour",
+      "week": "Semaine",
+      "prev": "Précédent",
+      "next": "Suivant",
+      "today": "Aujourd'hui",
+      "empty": "Aucun rendez-vous."
+    },
+    "bookings": {
+      "title": "Rendez-vous",
+      "search": "Rechercher un nom ou un e-mail",
+      "all": "Tous les statuts",
+      "customer": "Client",
+      "treatment": "Prestation",
+      "stylist": "Styliste",
+      "when": "Quand",
+      "status": "Statut",
+      "actions": "Actions",
+      "complete": "Terminer",
+      "cancel": "Annuler",
+      "noShow": "Absent",
+      "empty": "Aucun rendez-vous trouvé."
+    },
+    "treatments": {
+      "title": "Prestations",
+      "name": "Nom",
+      "duration": "Durée (min)",
+      "price": "Prix (EUR)",
+      "active": "Actif",
+      "save": "Enregistrer",
+      "saved": "Enregistré"
+    },
+    "stylists": {
+      "title": "Stylistes",
+      "hours": "Horaires de travail",
+      "day": "Jour",
+      "start": "Début",
+      "end": "Fin",
+      "break": "Pause",
+      "off": "Jour de repos",
+      "timeOff": "Congés",
+      "add": "Ajouter un congé",
+      "from": "Du",
+      "to": "Au",
+      "reason": "Motif",
+      "save": "Enregistrer",
+      "saved": "Enregistré"
+    },
+    "customers": {
+      "title": "Clients",
+      "visits": "Visites",
+      "empty": "Aucun client pour l'instant."
+    },
+    "activity": {
+      "title": "Historique d'activité",
+      "empty": "Aucune activité pour l'instant."
+    },
+    "forbidden": "Vous n'avez pas accès à cette page."
+  },
+  "days": [
+    "Dimanche",
+    "Lundi",
+    "Mardi",
+    "Mercredi",
+    "Jeudi",
+    "Vendredi",
+    "Samedi"
+  ],
+  "errors": {
+    "notFound": "Page introuvable",
+    "notFoundText": "Cette page n'existe pas.",
+    "home": "Retour à l'accueil",
+    "error": "Une erreur s'est produite",
+    "retry": "Réessayer"
+  }
+}

@@ -1,0 +1,214 @@
+{
+  "meta": {
+    "homeTitle": "BeautyDesk demo-schoonheidssalon – boek online je behandeling",
+    "homeDesc": "Demowebsite van een schoonheidssalon: haar-, nagel-, huid- en wenkbrauwbehandelingen. Kies een behandeling en een gekwalificeerde stylist en boek online een vrij tijdstip.",
+    "bookTitle": "Afspraak maken",
+    "bookDesc": "Kies een behandeling, een gekwalificeerde stylist en een tijdstip. Directe bevestiging, gratis annuleren tot 24 uur vooraf.",
+    "treatmentsTitle": "Behandelingen en prijzen",
+    "treatmentsDesc": "Ons aanbod met duur en prijzen.",
+    "teamTitle": "Onze stylisten",
+    "teamDesc": "Maak kennis met de stylisten en hun specialiteiten."
+  },
+  "nav": {
+    "home": "Home",
+    "treatments": "Behandelingen",
+    "team": "Stylisten",
+    "book": "Nu boeken",
+    "manage": "Mijn afspraak",
+    "admin": "Personeel",
+    "language": "Taal"
+  },
+  "demoBanner": "Demowebsite – fictief bedrijf, enkel demogegevens. Geen echte zaak; afspraken zijn niet echt.",
+  "home": {
+    "eyebrow": "Demo-schoonheidssalon",
+    "title": "Rustig, zorgvuldig, mooi.",
+    "lead": "Haar, nagels, huid en wenkbrauwen met een moderne boeking. We bieden enkel stylisten aan die gekwalificeerd zijn voor de gekozen behandeling.",
+    "cta": "Boek een behandeling",
+    "seeTreatments": "Bekijk behandelingen",
+    "hoursTitle": "Openingsuren",
+    "hours": "Dinsdag – zaterdag: 09:00 – 18:00 (maandag: enkel Sofie, 10:00 – 18:00)",
+    "closed": "Zondag: gesloten",
+    "locationTitle": "Waar vind je ons",
+    "location": "Adres en telefoonnummer zijn plaatshouders in deze demo.",
+    "why1": "Enkel gekwalificeerde stylisten",
+    "why1d": "Elke behandeling wordt enkel aangeboden met stylisten die de juiste vaardigheid hebben.",
+    "why2": "Jouw stylist, jouw tijd",
+    "why2d": "Kies je favoriete stylist of laat ons wie vrij en gekwalificeerd is toewijzen.",
+    "why3": "Duidelijk annuleringsbeleid",
+    "why3d": "Annuleer gratis met je privélink. Verplaatsen: annuleer en boek een nieuw tijdstip."
+  },
+  "treatments": {
+    "title": "Behandelingen en prijzen",
+    "minutes": "min",
+    "from": "Prijs",
+    "book": "Boek dit"
+  },
+  "team": {
+    "title": "Onze stylisten",
+    "book": "Boek bij {name}"
+  },
+  "book": {
+    "title": "Afspraak maken",
+    "step1": "Behandeling",
+    "step2": "Stylist",
+    "step3": "Datum en tijd",
+    "step4": "Jouw gegevens",
+    "anyStylist": "Eerste beschikbare stylist",
+    "pickDate": "Kies een datum",
+    "pickTime": "Kies een tijdstip",
+    "noSlots": "Geen vrije tijdstippen op deze dag. Probeer een andere datum of stylist.",
+    "loading": "Tijdstippen laden…",
+    "name": "Volledige naam",
+    "email": "E-mail",
+    "phone": "Telefoon (optioneel)",
+    "submit": "Boeking bevestigen",
+    "submitting": "Bezig met boeken…",
+    "privacy": "We gebruiken je gegevens alleen om deze demo-afspraak te beheren. Demogegevens worden regelmatig gewist.",
+    "errors": {
+      "name": "Vul je naam in (minstens 2 tekens).",
+      "email": "Vul een geldig e-mailadres in.",
+      "slot": "Sorry, dat tijdstip is net bezet. Kies een ander tijdstip.",
+      "past": "Dat tijdstip ligt in het verleden.",
+      "generic": "Er ging iets mis. Probeer het opnieuw.",
+      "choose": "Kies eerst een behandeling, stylist en tijdstip."
+    },
+    "with": "bij",
+    "on": "op",
+    "at": "om",
+    "total": "Totaal"
+  },
+  "confirm": {
+    "title": "Afspraak bevestigd",
+    "thanks": "Bedankt, {name}! Je afspraak is geboekt.",
+    "keep": "Bewaar deze privélink om je afspraak te bekijken of te annuleren:",
+    "ref": "Referentie",
+    "cancelled": "Deze afspraak is geannuleerd en het tijdstip is weer vrij.",
+    "cancelBtn": "Afspraak annuleren",
+    "cancelling": "Annuleren…",
+    "sure": "Deze afspraak annuleren?",
+    "yes": "Ja, annuleren",
+    "no": "Behouden",
+    "notFound": "Afspraak niet gevonden.",
+    "status": {
+      "CONFIRMED": "Bevestigd",
+      "COMPLETED": "Afgerond",
+      "CANCELLED": "Geannuleerd",
+      "NO_SHOW": "Niet verschenen"
+    },
+    "emailNote": "Demo: er wordt geen e-mail verstuurd. Bewaar de link van deze pagina."
+  },
+  "manage": {
+    "title": "Mijn afspraak zoeken",
+    "lead": "Plak je privélink of code.",
+    "code": "Boekingscode",
+    "go": "Afspraak openen"
+  },
+  "footer": {
+    "demo": "BeautyDesk is een portfolio-demo. Alle bedrijven, personen en prijzen zijn fictief.",
+    "privacy": "Privacyverklaring (plaatshouder)"
+  },
+  "login": {
+    "title": "Personeelslogin",
+    "email": "E-mail",
+    "password": "Wachtwoord",
+    "submit": "Aanmelden",
+    "demoHint": "Demoaccounts: owner@beautydesk.demo of sofie@beautydesk.demo, wachtwoord demo1234",
+    "invalid": "Onjuist e-mailadres of wachtwoord."
+  },
+  "admin": {
+    "nav": {
+      "dashboard": "Overzicht",
+      "calendar": "Kalender",
+      "bookings": "Afspraken",
+      "treatments": "Behandelingen",
+      "stylists": "Stylisten",
+      "customers": "Klanten",
+      "activity": "Activiteit",
+      "signOut": "Afmelden"
+    },
+    "dashboard": {
+      "title": "Overzicht",
+      "today": "Afspraken vandaag",
+      "upcoming": "Binnenkort (7 dagen)",
+      "revenue": "Omzet (demogegevens)",
+      "cancellations": "Annuleringspercentage",
+      "popular": "Populaire behandelingen",
+      "none": "Nog niets."
+    },
+    "calendar": {
+      "title": "Kalender",
+      "day": "Dag",
+      "week": "Week",
+      "prev": "Vorige",
+      "next": "Volgende",
+      "today": "Vandaag",
+      "empty": "Geen afspraken."
+    },
+    "bookings": {
+      "title": "Afspraken",
+      "search": "Zoek op naam of e-mail",
+      "all": "Alle statussen",
+      "customer": "Klant",
+      "treatment": "Behandeling",
+      "stylist": "Stylist",
+      "when": "Wanneer",
+      "status": "Status",
+      "actions": "Acties",
+      "complete": "Afronden",
+      "cancel": "Annuleren",
+      "noShow": "Niet verschenen",
+      "empty": "Geen afspraken gevonden."
+    },
+    "treatments": {
+      "title": "Behandelingen",
+      "name": "Naam",
+      "duration": "Duur (min)",
+      "price": "Prijs (EUR)",
+      "active": "Actief",
+      "save": "Opslaan",
+      "saved": "Opgeslagen"
+    },
+    "stylists": {
+      "title": "Stylisten",
+      "hours": "Werkuren",
+      "day": "Dag",
+      "start": "Start",
+      "end": "Einde",
+      "break": "Pauze",
+      "off": "Vrije dag",
+      "timeOff": "Verlof",
+      "add": "Verlof toevoegen",
+      "from": "Van",
+      "to": "Tot",
+      "reason": "Reden",
+      "save": "Opslaan",
+      "saved": "Opgeslagen"
+    },
+    "customers": {
+      "title": "Klanten",
+      "visits": "Bezoeken",
+      "empty": "Nog geen klanten."
+    },
+    "activity": {
+      "title": "Activiteitengeschiedenis",
+      "empty": "Nog geen activiteit."
+    },
+    "forbidden": "Je hebt geen toegang tot deze pagina."
+  },
+  "days": [
+    "Zondag",
+    "Maandag",
+    "Dinsdag",
+    "Woensdag",
+    "Donderdag",
+    "Vrijdag",
+    "Zaterdag"
+  ],
+  "errors": {
+    "notFound": "Pagina niet gevonden",
+    "notFoundText": "Deze pagina bestaat niet.",
+    "home": "Terug naar home",
+    "error": "Er ging iets mis",
+    "retry": "Opnieuw proberen"
+  }
+}
