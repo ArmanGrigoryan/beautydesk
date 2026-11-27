@@ -4,7 +4,7 @@
 
 ## Links
 - Repo: https://github.com/ArmanGrigoryan/beautydesk (branch `main`)
-- Live demo: PENDING (filled after deploy)
+- Live demo: https://beautydesk-pearl.vercel.app (Vercel Hobby + Neon free Postgres, eu-central-1)
 - Demo logins (fake): `owner@beautydesk.demo` (owner), `sofie@beautydesk.demo` (stylist), password `demo1234`
 
 ## Architecture
@@ -13,6 +13,7 @@ Same proven foundation as 01 BarberFlow (Next.js 16, `[lang]` en/nl/fr, Prisma 7
 ## Verified (actually run)
 - `npx vitest run`: 18 passed (slot logic, skills filtering for manicure/facial, unqualified stylist rejected server-side, 150-min colour booking, overlap rejected, simultaneous-request race, cancel reopens, invalid input).
 - Playwright e2e: 3 passed locally (manicure booked with the only nail-qualified stylist, unqualified stylists not shown, slot blocked, owner sees booking in admin, cancel reopens; admin redirect when signed out; EN/NL/FR homepages).
+- Playwright e2e against the production URL: 3 passed on the final run. NOTE: the very first production run had 1 failure in the booking test (timeout on a visible-element check, most likely cold start right after deploy); it passed on two re-runs.
 - `npm run build`, `npx tsc --noEmit`, `npx eslint src` clean; `node scripts/check-i18n.mjs` nl/fr match en.
 
 ## Known limitations
