@@ -32,7 +32,7 @@ export default async function TreatmentsAdmin({ params }: PageProps<"/[lang]/adm
               </div>
               <div>
                 <label className="label" htmlFor={`price-${s.id}`}>{t.price}</label>
-                <input id={`price-${s.id}`} name="priceEur" type="number" min={0} step="0.5" defaultValue={(s.priceCents / 100).toFixed(2)} className="field" />
+                <input id={`price-${s.id}`} name="priceEur" type="number" min={0} step="0.01" defaultValue={(s.priceCents / 100).toFixed(2)} className="field" />
               </div>
               <label className="flex min-h-[44px] items-center gap-2">
                 <input type="checkbox" name="active" defaultChecked={s.active} className="size-5" /> {t.active}
